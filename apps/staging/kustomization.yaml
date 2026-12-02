@@ -5,3 +5,5 @@ resources:
   - linkding
   - cloudflared
   - secrets-lab
+  - renovate
+

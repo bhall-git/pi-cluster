@@ -6,4 +6,5 @@ resources:
   - cloudflared
   - secrets-lab
   - renovate
+  - monitoring-tls
 

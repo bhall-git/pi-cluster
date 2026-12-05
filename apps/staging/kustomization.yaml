@@ -7,4 +7,5 @@ resources:
   - secrets-lab
   - renovate
   - monitoring-tls
+  - audiobookshelf
 

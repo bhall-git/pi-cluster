@@ -24,6 +24,22 @@ spec:
           volumeMounts:
             - name: audiobooks
               mountPath: /audiobooks
+            - name: podcasts
+              mountPath: /podcasts
+            - name: config
+              mountPath: /config
+            - name: metadata
+              mountPath: /metadata
       volumes:
         - name: audiobooks
-          emptyDir: {}
+          persistentVolumeClaim:
+            claimName: audiobooks
+        - name: podcasts
+          persistentVolumeClaim:
+            claimName: podcasts
+        - name: config
+          persistentVolumeClaim:
+            claimName: config
+        - name: metadata
+          persistentVolumeClaim:
+            claimName: metadata

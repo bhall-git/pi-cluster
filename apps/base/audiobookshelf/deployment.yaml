@@ -21,4 +21,9 @@ spec:
           envFrom:
             - configMapRef:
                 name: audiobookshelf-config
-
+          volumeMounts:
+            - name: audiobooks
+              mountPath: /audiobooks
+      volumes:
+        - name: audiobooks
+          emptyDir: {}

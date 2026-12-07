@@ -1,6 +1,6 @@
 apiVersion: v1
 data:
-    token: ENC[AES256_GCM,data:C63rYcbZcEw+hPt6mJe3U8hW07/vrJunt0kYQTDFLGNVq0rbFa8NxPTquTkk5XWTOjCJRnz8Va+qC8nt3Sraws0VGsy9J3mIECuCsrJp4XesnImX,iv:yy5xSARxHQIcB2veL5ly63moz7z0M5Ma2fqPcxQYGac=,tag:nUeYPjEEHbgWHmts60qHNA==,type:str]
+    token: ENC[AES256_GCM,data:6qxwlWJmpVuLLky1VQ1vJpgFWiYrGwZiDawXVGGVqzlG1oFWrXSwGE6QDwZbUxFAf/Hk5XncN1HH6+NzicoV+YIBiN6E+E4Tlqcld9EMJNfBdajct/rtbe251RiDLbSwjS7LdLxrVprRQP1Yfk8kdyBfnfno3+EgQKBbDH08rzDO/2jZ6dt0pWDcWneNGB6j2cD9rWh1kGU2UiiexBZs7IvxgNLBzYY+yHRMvVM/ZuMwlUsDfj4YpXNY2RlkjxQXkV1XFoAUr2lp0GdRlahJYYMRpsn2qf0XhVDgIroH0SzQUhJcCUD0CYiIQxqGErl2YN7AVYQyuISl5XMnCLk33D/swesmHl9k4E3zAP3vbds2dayybhR+EDUMX2zVGOkXEghNf0jdpDgDcdQER5JxozsP8/MMv/s8qRrf/Si4llwha5ltVC80qHPbcV8=,iv:3+9gsA6i1G5ojoMQpe7Ax6YCZqgqfQMw/ZfLRmH+pD0=,tag:lZ409LVEgmpfdPBZE9/zIA==,type:str]
 kind: Secret
 metadata:
     name: audiobookshelf-tunnel-token
@@ -9,14 +9,14 @@ sops:
     age:
         - enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBuZEpkNHQySjg2T0p6eW16
-            QVlMLzNvUlVLOTQ1Q1llbXNhNDJianYzTUVNClFFWmd3b2hueEw2L3ZFZ0tXalkz
-            WGNzSGE2NlhjODZiRmdib0J6Q2piUjgKLS0tIEdGZ0lQNkZNWlFyTXlxdmFKaFdH
-            bVZkd080UzVVZVl1WW40NkZnZENPTWcKk1ZDlk5VT0SNtDvY7aIaLcvxCW+q55G7
-            bAI5snNa/AjZtO0exXL9ZqBrcU7Sg06UyEMDXxEUOpmLN6yPA+3SSQ==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBaWUNhOHNBbzF0QXY5TVlD
+            NDVRTFZPaW9Pa05Ba09wbE1KWXovNFF0ZmljCjJOL1dPeGMzUGxjYXA4WWxaQjNo
+            bDhwcXkrZGZmeXNsR2hLYXdJVmUzZ28KLS0tIHpiczZ2Ykw5U2lMYm1uNEVMamJ2
+            MVBlNHZYRXZKeGR0WGYzTWJybUxJRXMKiGsxSXJVAqskJIVfOuOa/WyOidIMRrfd
+            45oxFghDBcGoQ5P28U9NLY8BVINh5MAGWWNT8R62Cz1OgmHOD1cgUw==
             -----END AGE ENCRYPTED FILE-----
           recipient: age1vnl52fgwz7zp964dlpc93uul0vk7cm79nzwtgm3utgeez2krefrqk7zlxn
     encrypted_regex: ^(data|stringData)$
-    lastmodified: "2026-12-07T20:08:56Z"
-    mac: ENC[AES256_GCM,data:1t3kPWx5wdIe8NT538Fn0F9r4JBZVERClqTMVOYlnPCyohodtq3nBcqhMUdT1JNMMbKlHyQnOqqV8kCmpZtlu0R6vDbZw0bBu+Zs3j/7d0+2t17VBHEF/T3QBE7HVeG7pROEzi6ZLxLuSRKd4bmYgG3U9b8Cr/4ZxcjpBC//ENE=,iv:yixLHzh203WvgY8HOmX804ffWmN6nBYzL1iW5bb2vZ0=,tag:xoecWxA5v1rCISo6hye6ow==,type:str]
+    lastmodified: "2026-12-07T20:54:18Z"
+    mac: ENC[AES256_GCM,data:D9kjFeezL1ESacVxCRt9MBuR3MVAqitkNdcRwTpPxIIdBOvnk5QqAJoP59MaFx3RFqa4DWB+GUa2tLDE2xsrRniu394eHrB7YefjP8EQJn5HPR0Bp/04RWLKO4HnU+LIvShPF62DNpsFzVlqW6q4wB6xRuVyTQLrLU40oUU7Ls0=,iv:LOhBL6ItkrqMDW4OmJttoxsQjha841ILqFhhYWbieac=,tag:v5WCL/CJh37ZNYxJSAy/9w==,type:str]
     version: 3.13.3

@@ -1,0 +1,22 @@
+apiVersion: v1
+data:
+    token: ENC[AES256_GCM,data:C63rYcbZcEw+hPt6mJe3U8hW07/vrJunt0kYQTDFLGNVq0rbFa8NxPTquTkk5XWTOjCJRnz8Va+qC8nt3Sraws0VGsy9J3mIECuCsrJp4XesnImX,iv:yy5xSARxHQIcB2veL5ly63moz7z0M5Ma2fqPcxQYGac=,tag:nUeYPjEEHbgWHmts60qHNA==,type:str]
+kind: Secret
+metadata:
+    name: audiobookshelf-tunnel-token
+    namespace: audiobookshelf
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBuZEpkNHQySjg2T0p6eW16
+            QVlMLzNvUlVLOTQ1Q1llbXNhNDJianYzTUVNClFFWmd3b2hueEw2L3ZFZ0tXalkz
+            WGNzSGE2NlhjODZiRmdib0J6Q2piUjgKLS0tIEdGZ0lQNkZNWlFyTXlxdmFKaFdH
+            bVZkd080UzVVZVl1WW40NkZnZENPTWcKk1ZDlk5VT0SNtDvY7aIaLcvxCW+q55G7
+            bAI5snNa/AjZtO0exXL9ZqBrcU7Sg06UyEMDXxEUOpmLN6yPA+3SSQ==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1vnl52fgwz7zp964dlpc93uul0vk7cm79nzwtgm3utgeez2krefrqk7zlxn
+    encrypted_regex: ^(data|stringData)$
+    lastmodified: "2026-12-07T20:08:56Z"
+    mac: ENC[AES256_GCM,data:1t3kPWx5wdIe8NT538Fn0F9r4JBZVERClqTMVOYlnPCyohodtq3nBcqhMUdT1JNMMbKlHyQnOqqV8kCmpZtlu0R6vDbZw0bBu+Zs3j/7d0+2t17VBHEF/T3QBE7HVeG7pROEzi6ZLxLuSRKd4bmYgG3U9b8Cr/4ZxcjpBC//ENE=,iv:yixLHzh203WvgY8HOmX804ffWmN6nBYzL1iW5bb2vZ0=,tag:xoecWxA5v1rCISo6hye6ow==,type:str]
+    version: 3.13.3
